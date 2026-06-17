@@ -1,0 +1,246 @@
+body {
+    font-family: sans-serif;
+    background: #f4f7fc;
+    color: #1f2937;
+}
+
+.service-hero {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: #fff;
+    padding: 90px 20px 80px;
+    text-align: center;
+}
+
+.service-hero-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    opacity: 0.85;
+    margin-bottom: 16px;
+    font-size: 0.9em;
+}
+
+.service-hero h1 {
+    /* font-size: clamp(2.4rem, 4vw, 4rem); */
+    font-size: 55px;
+    line-height: 1.05;
+    margin-bottom: 20px;
+}
+
+.service-hero p {
+    font-size: 1.05rem;
+    max-width: 720px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+    opacity: 0.92;
+}
+
+.hero-cta {
+    border: none;
+    background: #ffd700;
+    color: #1e3c72;
+    padding: 14px 32px;
+    border-radius: 999px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: 700;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hero-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+.marquee-wrapper {
+    overflow: hidden;
+    background: #0a2540;
+    padding: 16px 0;
+}
+
+.marquee {
+    display: inline-flex;
+    gap: 80px;
+    animation: marquee 16s linear infinite;
+    white-space: nowrap;
+}
+
+.marquee span {
+    display: inline-flex;
+    align-items: center;
+    font-size: 0.95rem;
+    color: #f8fafc;
+}
+
+@keyframes marquee {
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.services-section {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 60px 20px 80px;
+}
+
+.service-intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.service-intro h2 {
+    font-size: 2.2rem;
+    color: #1e3c72;
+    margin-bottom: 16px;
+}
+
+.service-intro p {
+    max-width: 680px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: #090f16;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(220px, 1fr));
+    gap: 24px;
+}
+
+.service-card {
+    background: #fff;
+    border-radius: 24px;
+    padding: 32px;
+    min-height: 240px;
+    box-shadow: 0 18px 35px rgba(15, 23, 42, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.service-card h3 {
+    color: #1e3c72;
+    margin-bottom: 16px;
+    font-size: 1.25rem;
+}
+
+.service-card p {
+    color: #4b5563;
+    line-height: 1.8;
+    margin: 0;
+}
+
+footer {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-around;
+    gap: 40px;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+footer h3 {
+    font: 1.8em sans-serif;
+    letter-spacing: 2px;
+    color: #ffd700;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+footer h4 {
+    font: 1.2em sans-serif;
+    padding-bottom: 10px;
+    color: #ffffff;
+    font-weight: 700;
+    border-bottom: 2px solid #ffd700;
+    display: inline-block;
+}
+
+.footer1,
+.footer2 {
+    min-width: 200px;
+}
+
+.footer1 h5,
+.footer2 h5 {
+    font: 0.95em sans-serif;
+    padding-bottom: 10px;
+    margin-bottom: 8px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer1 h5:hover,
+.footer2 h5:hover {
+    color: #ffd700;
+    transform: translateX(8px);
+}
+
+footer a {
+    color: #e0e0e0;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+footer a:hover {
+    color: #ffd700;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.whatsapp-link {
+    color: #25d366;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.whatsapp-link:hover {
+    color: #20ba5a;
+    text-decoration: underline;
+    transform: scale(1.05);
+}
+
+.footer-bottom {
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 20px;
+    margin-top: 20px;
+    color: #b0b0b0;
+    font-size: 0.9em;
+}
+
+@media (max-width: 960px) {
+    .service-grid {
+        grid-template-columns: repeat(2, minmax(220px, 1fr));
+    }
+}
+
+@media (max-width: 680px) {
+    .service-hero {
+        padding: 60px 16px 50px;
+    }
+
+    .service-hero h1 {
+        font-size: 2.4rem;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+}

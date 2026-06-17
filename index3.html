@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Flight - PlutoWays</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./flight.css" />
+    <link rel="stylesheet" href="./index3reg.css" />
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <h1><img src="./img/pngegg (17).png" alt="" width="30" />PlutoWays</h1>
+        <ul>
+          <li><a href="./index.html">HOME</a></li>
+          <li><a href="./index2.html">ABOUT</a></li>
+          <li><a href="./index5.html">SERVICE</a></li>
+          <li><a href="./index4.html">FAQs</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container">
+      <div class="card">
+        <h2>✈️ Find Your Flights</h2>
+
+        <form id="flightform">
+          <!-- Trip type
+             <div class="trip-toogle">
+                <label><input type="radio" name="trip" value="roundtrip" checked>Round Trip</label>
+                <label><input type="radio" name="trip" value="oneway" checked>One Way</label>
+             </div> -->
+
+          <!-- from / to with swap -->
+          <div class="grid">
+            <div class="field">
+              <label>From</label>
+              <input
+                type="text"
+                id="from"
+                list="airport-options"
+                placeholder="Lagos LOS"
+                required
+              />
+            </div>
+            <!-- <button type="button" class="swap-btn" id="swapBtn">✅</button> -->
+            <div class="field">
+              <label>To</label>
+              <input
+                type="text"
+                id="to"
+                list="airport-options"
+                placeholder="Abuja ABV"
+                required
+              />
+            </div>
+          </div>
+          <datalist id="airport-options">
+            <option value="Lagos LOS"></option>
+            <option value="Abuja ABV"></option>
+            <option value="Kaduna KAD"></option>
+            <option value="Port Harcourt PHC"></option>
+            <option value="Enugu ENA"></option>
+            <option value="Uyo UYO"></option>
+            <option value="Kano KAN"></option>
+            <option value="Ibadan IBA"></option>
+            <option value="Ilorin ILR"></option>
+            <option value="Minna MNA"></option>
+            <option value="Sokoto SKO"></option>
+            <option value="Yola YLA"></option>
+            <option value="Makurdi MKD"></option>
+            <option value="Benin BNI"></option>
+            <option value="Akure AKR"></option>
+            <option value="Calabar CBQ"></option>
+            <option value="Jos JOS"></option>
+            <option value="London LHR"></option>
+            <option value="London Stansted"></option>
+            <option value="London Luton"></option>
+            <option value="London Gatwick"></option>
+            <option value="London City LCV"></option>
+            <option value="Manchester MAN"></option>
+            <option value="Edinburgh EDI"></option>
+            <option value="Glasgow GLA"></option>
+            <option value="Birmingham BHX"></option>
+            <option value="Leeds LBA"></option>
+            <option value="Bristol BRS"></option>
+            <option value="Belfast BFS"></option>
+            <option value="Nottingham East Midlands"></option>
+            <option value="Liverpool LIV"></option>
+            <option value="Dubai DXB"></option>
+            <option value="New York JFK"></option>
+            <option value="Accra ACC"></option>
+            <option value="Johannesburg JNB"></option>
+            <option value="Nairobi NBO"></option>
+            <option value="Istanbul IST"></option>
+            <option value="Paris CDG"></option>
+            <option value="Berlin BER"></option>
+            <option value="Amsterdam AMS"></option>
+            <option value="Rome FCO"></option>
+            <option value="Madrid MAD"></option>
+            <option value="Barcelona BCN"></option>
+            <option value="Singapore SIN"></option>
+            <option value="Tokyo HND"></option>
+            <option value="Bangkok BKK"></option>
+            <option value="Hong Kong HKG"></option>
+            <option value="Seoul Incheon"></option>
+            <option value="Doha DOH"></option>
+            <option value="Abu Dhabi ADW"></option>
+            <option value="Riyadh RUH"></option>
+            <option value="Los Angeles LAX"></option>
+            <option value="Toronto YYZ"></option>
+            <option value="Mexico City MEX"></option>
+            <option value="Cairo CAI"></option>
+            <option value="Cape Town CPT"></option>
+            <option value="Delhi DEL"></option>
+            <option value="Mumbai BOM"></option>
+            <option value="Addis Ababa ADD"></option>
+            <option value="Dar es Salaam DAR"></option>
+            <option value="Kigali KGL"></option>
+            <option value="Kampala EBB"></option>
+            <option value="Dakar DSS"></option>
+            <option value="Casablanca CMN"></option>
+            <option value="Marrakech RAK"></option>
+            <option value="Tunis TUN"></option>
+            <option value="Durban DUR"></option>
+            <option value="Mombasa MBA"></option>
+            <option value="Lusaka LUN"></option>
+            <option value="Harare HRE"></option>
+            <option value="Gaborone GBE"></option>
+            <option value="Douala DLA"></option>
+            <option value="Luanda LAD"></option>
+            <option value="Abidjan ABJ"></option>
+            <option value="Kumasi KUM"></option>
+            <option value="Alexandria ALY"></option>
+            <option value="Sao Paulo GIG"></option>
+            <option value="Buenos Aires EZE"></option>
+            <option value="Rio de Janeiro SDU"></option>
+            <option value="Lima LIM"></option>
+            <option value="Bogota BOG"></option>
+            <option value="Sydney SYD"></option>
+            <option value="Melbourne MEL"></option>
+            <option value="Auckland AKL"></option>
+            <option value="Brisbane BNE"></option>
+            <option value="Manila MNL"></option>
+            <option value="Jakarta CGK"></option>
+            <option value="Kuala Lumpur KUL"></option>
+            <option value="Taipei TPE"></option>
+            <option value="Jeddah JED"></option>
+            <option value="Kuwait KWI"></option>
+            <option value="Beirut BIR"></option>
+            <option value="Amman AMM"></option>
+            <option value="Frankfurt FRA"></option>
+            <option value="Zurich ZRH"></option>
+            <option value="Vienna VIE"></option>
+            <option value="Stockholm ARV"></option>
+            <option value="Dublin DUB"></option>
+            <option value="Chicago ORD"></option>
+            <option value="San Francisco SFO"></option>
+            <option value="Vancouver YVR"></option>
+            <option value="Miami MIA"></option>
+            <option value="Boston BOS"></option>
+            <option value="Seattle SEA"></option>
+            <option value="Moscow SVO"></option>
+            <option value="Prague PRG"></option>
+            <option value="Budapest BUD"></option>
+            <option value="Athens ATH"></option>
+            <option value="Atlanta ATL"></option>
+            <option value="Denver DEN"></option>
+            <option value="Dallas DFW"></option>
+            <option value="Houston IAH"></option>
+            <option value="Philadelphia PHL"></option>
+            <option value="Phoenix PHX"></option>
+            <option value="Minneapolis MSP"></option>
+            <option value="Detroit DTW"></option>
+            <option value="Orlando MCO"></option>
+            <option value="Fort Lauderdale FLL"></option>
+            <option value="Las Vegas LVS"></option>
+            <option value="New Orleans MSY"></option>
+            <option value="San Diego SAN"></option>
+            <option value="Austin AUS"></option>
+            <option value="Salt Lake City SLC"></option>
+          </datalist>
+
+          <!-- Dates -->
+          <div class="grid" style="margin-top: 16px">
+            <div class="field">
+              <label>Depart</label>
+              <input type="date" id="depart" required />
+            </div>
+            <div class="field" id="returnField">
+              <label>Return</label>
+              <input type="date" id="return" />
+            </div>
+          </div>
+
+          <!-- Passenger + Class -->
+          <div class="grid" style="margin-top: 16px">
+            <div class="field">
+              <label>Passengers</label>
+              <select id="passengers">
+                <option>1 Adult</option>
+                <option>2 Adults</option>
+                <option>3 Adults</option>
+                <option>4 Adults</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Class</label>
+              <select id="class">
+                <option value="economy">Economy</option>
+                <option value="premium">Premium Economy</option>
+                <option value="business">Business</option>
+                <option value="first">First Class</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" style="margin-top: 20px" class="search-btn">
+            Search Flights
+          </button>
+        </form>
+        <div
+          id="formMessage"
+          class="hidden"
+          style="margin-top: 16px; color: #b91c1c"
+        ></div>
+      </div>
+      <div id="resultcontainer" class="hidden"></div>
+    </div>
+    <script src="./index3reg.js"></script>
+  </body>
+</html>
